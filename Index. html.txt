@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Match Links</title>
+    <style>
+        body { 
+            font-family: 'Times New Roman', serif; /* Classic serif font */
+            margin: 20px; 
+            background-color: #228B22; /* Cricket pitch green */
+            color: #FFFFFF; /* White text for contrast */
+        }
+        h1 { 
+            color: #FF0000; /* Red for wickets */
+            text-align: center; 
+            font-size: 2.5em; 
+        }
+        p { 
+            text-align: center; 
+            font-size: 1.2em; 
+        }
+        ul { 
+            list-style-type: none; 
+            padding: 0; 
+            max-width: 600px; 
+            margin: 0 auto; 
+        }
+        li { 
+            margin: 15px 0; 
+            background-color: rgba(255, 255, 255, 0.1); /* Semi-transparent white background for links */
+            padding: 10px; 
+            border-radius: 5px; 
+        }
+        a { 
+            color: #FFD700; /* Gold for links, like a cricket trophy */
+            text-decoration: none; 
+            font-weight: bold; 
+        }
+        a:hover { 
+            text-decoration: underline; 
+            color: #FFFFFF; 
+        }
+    </style>
+</head>
+<body>
+    <h1>Cricket Match Links</h1>
+    <p>Welcome to the pitch! Here are some links to thrilling cricket matches. Click to dive into the action.</p>
+    
+    <ul>
+        <li><a href="https://crickcast-ss2h.pages.dev/" target="_blank">Match 1: India vs. Australia - Live Stream</a></li>
+        <li><a href="https://crickcast-ss2h.pages.dev/" target="_blank">Match 2: England vs. Pakistan - Highlights</a></li>
+        <li><a href="https://crickcast-ss2h.pages.dev/" target="_blank">Match 3: South Africa vs. New Zealand - Scorecard</a></li>
+        <li><a href="https://crickcast-ss2h.pages.dev/" target="_blank">Match 4: West Indies vs. Bangladesh - Full Replay</a></li>
+        <li><a href="https://crickcast-fancode.pages.dev/" target="_blank">Match 5: T20 World Cup Final - Analysis</a></li>
+    </ul>
+    
+    <p>More matches coming soon! Stay tuned for the next innings.</p>
+</body>
+</html>
